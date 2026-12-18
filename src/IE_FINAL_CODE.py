@@ -5,8 +5,11 @@ import numpy as np
 # =============================
 # STEP 1: Load the RGB Image
 # =============================
-input_image = r"C:\Users\rishi\OneDrive\Desktop\WIN_20260316_13_40_03_Pro.jpg"
-output_dir = r"E:\IMAGE ENCRYPTION"
+project_dir = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+input_image = os.path.join(project_dir, "data", "input.jpg")
+output_dir = os.path.join(project_dir, "results")
+
 os.makedirs(output_dir, exist_ok=True)
 
 image = Image.open(input_image).convert("RGB")

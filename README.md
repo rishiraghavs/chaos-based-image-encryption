@@ -51,15 +51,8 @@ The encryption framework is evaluated using the following image analysis metrics
 - **Correlation Analysis:** Examines relationships between adjacent pixels in horizontal, vertical and diagonal directions.
 - **Noise and Occlusion Analysis:** Studies the effect of image disturbances and partial data loss.
 
-## 📷 Results
 
-The project evaluates the transformation of original RGB images into encrypted images and verifies the reconstruction through the corresponding decryption process.
 
-Add your actual result images here:
-
-| Original Image | Encrypted Image | Decrypted Image |
-|---|---|---|
-| Add image | Add image | Add image |
 
 ## 📁 Repository Structure
 
